@@ -38,10 +38,6 @@ inputs:
     description: 'NetBird client release to install, such as 0.78.1. Must be 0.67.0 or newer. Defaults to the newest release.'
     required: false
     default: 'latest'
-  github-token:
-    description: 'Raises the GitHub API rate limit while resolving a pinned `version`. Sent only when `version` is pinned. Pass an empty string to withhold it.'
-    required: false
-    default: ${{ github.token }}
   timeout:
     description: 'Seconds allowed for each wait: the peer connecting, the exit node route reaching it, and the `dns-hostnames` resolving. The names share the third between them rather than getting one each.'
     required: false
